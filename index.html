@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Wordle</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container">
+      <div class="brand">
+        <span class="logo">W</span>
+        <span class="title">Wordle</span>
+      </div>
+      <nav class="actions">
+        <button id="newGameBtn" class="btn">Neue Runde</button>
+        <button id="helpBtn" class="btn btn-ghost">Hilfe</button>
+        <button id="themeToggle" class="btn btn-ghost" aria-label="Theme">🌙</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="app" class="container">
+    <div class="board-card">
+      <div class="history">
+  <h2>Letzte Versuche</h2>
+  <ul id="guessHistory"></ul>
+  <button id="clearHistory" class="btn btn-ghost">Verlauf löschen</button>
+  </div>
+      <div id="board"></div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+  <script src="theme.js"></script>
+  <script src="show.js"></script>
+  <script src="backend.js"></script>
+</body>
+</html>
